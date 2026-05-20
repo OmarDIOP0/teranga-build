@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="terangabuild.client/terangabuild.client.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="TerangaBuild.Server/TerangaBuild.Server.csproj" />
+</Solution>

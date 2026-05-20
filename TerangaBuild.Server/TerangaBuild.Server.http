@@ -1,0 +1,6 @@
+@TerangaBuild.Server_HostAddress = http://localhost:5038
+
+GET {{TerangaBuild.Server_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
